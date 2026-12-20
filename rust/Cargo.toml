@@ -1,0 +1,9 @@
+[package]
+name = "lan_discovery"
+version = "1.0.0"
+edition = "2021"
+
+[profile.release]
+opt-level = 2
+strip = true
+lto = true
